@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-14T01:18:37 EEST" name="AFAQY Automation Assessment Suite" finished-at="2026-05-14T01:19:55 EEST" duration-ms="78405">
+    <groups>
+    </groups>
+    <test started-at="2026-05-14T01:18:37 EEST" name="Signup and Signout Tests" finished-at="2026-05-14T01:19:55 EEST" duration-ms="78405">
+      <class name="com.afaqy.automation.tests.signup.SignupTests">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:18:40 EEST" name="setUp" finished-at="2026-05-14T01:18:50 EEST" duration-ms="9735" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_signupAndSignout(com.afaqy.automation.data.SignupUser)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:18:50 EEST" name="tc01_signupAndSignout" description="Register a new user and sign out successfully" data-provider="randomUsers" finished-at="2026-05-14T01:19:05 EEST" duration-ms="14201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SignupUser(name=Janae Parker, email=janae.parker1778710720744@testmail.com, title=Mr, password=Test@463770, day=18, month=March, year=1996, firstName=Janae, lastName=Parker, company=Smith-Powlowski, address1=0662 Pfeffer Harbor, address2=Apt. 185, country=Canada, state=Florida, city=East Newton, zipcode=54516, mobileNumber=3552978490, newsletter=true, specialOffers=true)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_signupAndSignout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:05 EEST" name="tearDown" finished-at="2026-05-14T01:19:05 EEST" duration-ms="427" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_signupAndSignout status=SUCCESS method=SignupTests.tc01_signupAndSignout(com.afaqy.automation.data.SignupUser)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:05 EEST" name="setUp" finished-at="2026-05-14T01:19:09 EEST" duration-ms="4225" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_signupAndSignout(com.afaqy.automation.data.SignupUser)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:09 EEST" name="tc01_signupAndSignout" description="Register a new user and sign out successfully" data-provider="randomUsers" finished-at="2026-05-14T01:19:20 EEST" duration-ms="10423" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SignupUser(name=Dario Marvin, email=dario.marvin1778710720855@testmail.com, title=Mrs, password=Test@288258, day=28, month=October, year=1992, firstName=Dario, lastName=Marvin, company=Greenholt, Parker and Harvey, address1=55451 Ward Streets, address2=Suite 860, country=Canada, state=Arizona, city=East Lowellhaven, zipcode=62373, mobileNumber=2690900244, newsletter=true, specialOffers=true)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_signupAndSignout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:20 EEST" name="tearDown" finished-at="2026-05-14T01:19:20 EEST" duration-ms="296" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_signupAndSignout status=SUCCESS method=SignupTests.tc01_signupAndSignout(com.afaqy.automation.data.SignupUser)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:20 EEST" name="setUp" finished-at="2026-05-14T01:19:25 EEST" duration-ms="5280" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc01_signupAndSignout(com.afaqy.automation.data.SignupUser)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:25 EEST" name="tc01_signupAndSignout" description="Register a new user and sign out successfully" data-provider="randomUsers" finished-at="2026-05-14T01:19:35 EEST" duration-ms="9977" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SignupUser(name=Magen Quigley, email=magen.quigley1778710720859@testmail.com, title=Mrs, password=Test@821279, day=27, month=August, year=1989, firstName=Magen, lastName=Quigley, company=Bartoletti, Cole and Weissnat, address1=566 Annamarie Plains, address2=Apt. 517, country=United States, state=Texas, city=Kerlukestad, zipcode=07293, mobileNumber=5025879079, newsletter=true, specialOffers=true)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_signupAndSignout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:35 EEST" name="tearDown" finished-at="2026-05-14T01:19:36 EEST" duration-ms="307" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc01_signupAndSignout status=SUCCESS method=SignupTests.tc01_signupAndSignout(com.afaqy.automation.data.SignupUser)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:36 EEST" name="setUp" finished-at="2026-05-14T01:19:40 EEST" duration-ms="4084" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc02_duplicateEmailShowsError()[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:40 EEST" name="tc02_duplicateEmailShowsError" description="Signup with an already registered email shows error" finished-at="2026-05-14T01:19:55 EEST" duration-ms="15263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_duplicateEmailShowsError -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d]" started-at="2026-05-14T01:19:55 EEST" name="tearDown" finished-at="2026-05-14T01:19:55 EEST" duration-ms="310" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=tc02_duplicateEmailShowsError status=SUCCESS method=SignupTests.tc02_duplicateEmailShowsError()[pri:0, instance:com.afaqy.automation.tests.signup.SignupTests@73041b7d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.afaqy.automation.tests.signup.SignupTests -->
+    </test> <!-- Signup and Signout Tests -->
+  </suite> <!-- AFAQY Automation Assessment Suite -->
+</testng-results>

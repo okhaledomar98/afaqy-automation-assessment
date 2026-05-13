@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="87.713" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Automation Tasks\Tasks\afaqy-automation-assessment\target\test-classes;D:\Automation Tasks\Tasks\afaqy-automation-assessment\target\classes;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-java\4.21.0\selenium-java-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-api\4.21.0\selenium-api-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.21.0\selenium-chrome-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.21.0\selenium-chromium-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-json\4.21.0\selenium-json-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.21.0\selenium-manager-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.21.0\selenium-devtools-v123-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.21.0\selenium-devtools-v124-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.21.0\selenium-devtools-v125-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.21.0\selenium-devtools-v85-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.21.0\selenium-edge-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.21.0\selenium-firefox-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-http\4.21.0\selenium-http-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.21.0\selenium-ie-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.21.0\selenium-remote-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\com\google\guava\guava\33.2.0-jre\guava-33.2.0-jre.jar;C:\Users\omar Khaled\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\omar Khaled\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\omar Khaled\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\omar Khaled\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\omar Khaled\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\omar Khaled\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-api\1.38.0\opentelemetry-api-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-context\1.38.0\opentelemetry-context-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.38.0\opentelemetry-exporter-logging-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.38.0\opentelemetry-sdk-common-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.38.0\opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.38.0\opentelemetry-sdk-extension-autoconfigure-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.38.0-alpha\opentelemetry-api-incubator-1.38.0-alpha.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.38.0\opentelemetry-sdk-trace-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.38.0\opentelemetry-sdk-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.38.0\opentelemetry-sdk-metrics-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.38.0\opentelemetry-sdk-logs-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-os\4.21.0\selenium-os-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.21.0\selenium-safari-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-support\4.21.0\selenium-support-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\omar Khaled\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\omar Khaled\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\omar Khaled\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-testng\2.27.0\allure-testng-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-java-commons\2.27.0\allure-java-commons-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-model\2.27.0\allure-model-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-test-filter\2.27.0\allure-test-filter-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\omar Khaled\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\omar Khaled\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\omar Khaled\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\omar Khaled\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\omar Khaled\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\omar Khaled\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\omar Khaled\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\omar Khaled\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;C:\Users\omar Khaled\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\omar Khaled\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\omar Khaled\.m2\repository\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Africa/Cairo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\omar Khaled\AppData\Local\Temp\surefire9545820788457990702\surefirebooter-20260514011826376_3.jar C:\Users\omar Khaled\AppData\Local\Temp\surefire9545820788457990702 2026-05-14T01-18-25_741-jvmRun1 surefire-20260514011826376_1tmp surefire_0-20260514011826376_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Automation Tasks\Tasks\afaqy-automation-assessment\target\test-classes;D:\Automation Tasks\Tasks\afaqy-automation-assessment\target\classes;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-java\4.21.0\selenium-java-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-api\4.21.0\selenium-api-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.21.0\selenium-chrome-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.21.0\selenium-chromium-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-json\4.21.0\selenium-json-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.21.0\selenium-manager-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v123\4.21.0\selenium-devtools-v123-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v124\4.21.0\selenium-devtools-v124-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.21.0\selenium-devtools-v125-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.21.0\selenium-devtools-v85-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.21.0\selenium-edge-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.21.0\selenium-firefox-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-http\4.21.0\selenium-http-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.21.0\selenium-ie-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.21.0\selenium-remote-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\com\google\guava\guava\33.2.0-jre\guava-33.2.0-jre.jar;C:\Users\omar Khaled\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\omar Khaled\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\omar Khaled\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\omar Khaled\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\omar Khaled\.m2\repository\com\google\errorprone\error_prone_annotations\2.26.1\error_prone_annotations-2.26.1.jar;C:\Users\omar Khaled\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-api\1.38.0\opentelemetry-api-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-context\1.38.0\opentelemetry-context-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.38.0\opentelemetry-exporter-logging-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.38.0\opentelemetry-sdk-common-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.38.0\opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.38.0\opentelemetry-sdk-extension-autoconfigure-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.38.0-alpha\opentelemetry-api-incubator-1.38.0-alpha.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.38.0\opentelemetry-sdk-trace-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.38.0\opentelemetry-sdk-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.38.0\opentelemetry-sdk-metrics-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.38.0\opentelemetry-sdk-logs-1.38.0.jar;C:\Users\omar Khaled\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-os\4.21.0\selenium-os-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.21.0\selenium-safari-driver-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\seleniumhq\selenium\selenium-support\4.21.0\selenium-support-4.21.0.jar;C:\Users\omar Khaled\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\omar Khaled\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\omar Khaled\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\omar Khaled\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-testng\2.27.0\allure-testng-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-java-commons\2.27.0\allure-java-commons-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-model\2.27.0\allure-model-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\io\qameta\allure\allure-test-filter\2.27.0\allure-test-filter-2.27.0.jar;C:\Users\omar Khaled\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\omar Khaled\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\omar Khaled\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\omar Khaled\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\omar Khaled\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\omar Khaled\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\omar Khaled\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\omar Khaled\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\omar Khaled\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;C:\Users\omar Khaled\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\omar Khaled\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\omar Khaled\.m2\repository\org\projectlombok\lombok\1.18.32\lombok-1.18.32.jar;"/>
+    <property name="allure.results.directory" value="D:\Automation Tasks\Tasks\afaqy-automation-assessment\target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\omar Khaled"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-07-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Automation Tasks\Tasks\afaqy-automation-assessment"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\omar Khaled\AppData\Local\Temp\surefire9545820788457990702\surefirebooter-20260514011826376_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.8+9-LTS-211"/>
+    <property name="user.name" value="omar Khaled"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\omar Khaled\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\OMARKH~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.8"/>
+    <property name="user.dir" value="D:\Automation Tasks\Tasks\afaqy-automation-assessment"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Python311\Scripts\;C:\Python311\;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;D:\Programs\Seleinum\apache-maven-3.8.5\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Java\jdk-17\bin;C:\maven\apache-maven-3.9.4\bin;D:\Automation Testing\Performance\apache-jmeter-5.6.3\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Users\omar Khaled\AppData\Local\Microsoft\WindowsApps;;C:\Users\omar Khaled\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\omar Khaled\AppData\Roaming\npm;C:\Users\omar Khaled\AppData\Local\Programs\cursor\resources\app\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.8+9-LTS-211"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="tc01_signupAndSignout[SignupUser(name=Janae Parker, email=janae.parker1778710720744@testmail.com, title=Mr, password=Test@463770, day=18, month=March, year=1996, firstName=Janae, lastName=Parker, company=Smith-Powlowski, address1=0662 Pfeffer Harbor, address2=Apt. 185, country=Canada, state=Florida, city=East Newton, zipcode=54516, mobileNumber=3552978490, newsletter=true, specialOffers=true)](1)" classname="com.afaqy.automation.tests.signup.SignupTests" time="14.187">
+    <system-out><![CDATA[01:18:50.358 [main] INFO  com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+01:18:50.977 [main] INFO  com.afaqy.automation.listeners.TestListener - ? STARTING: tc01_signupAndSignout
+01:18:52.311 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+01:18:52.314 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+01:18:52.757 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Janae Parker' into: By.cssSelector: input[data-qa='signup-name']
+01:18:52.758 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Janae Parker
+01:18:52.970 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'janae.parker1778710720744@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+01:18:52.973 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup email: janae.parker1778710720744@testmail.com
+01:18:54.593 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+01:18:54.594 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+01:18:54.756 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender1
+01:18:54.757 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Selected title: Mr
+01:18:54.933 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Test@463770' into: By.id: password
+01:18:55.313 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'March' from: By.id: months
+01:18:55.555 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+01:18:55.631 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+01:18:55.811 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Janae' into: By.id: first_name
+01:18:55.985 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Parker' into: By.id: last_name
+01:18:56.186 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Smith-Powlowski' into: By.id: company
+01:18:56.388 [main] INFO  com.afaqy.automation.core.BasePage - Typed '0662 Pfeffer Harbor' into: By.id: address1
+01:18:56.565 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Apt. 185' into: By.id: address2
+01:18:56.720 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'Canada' from: By.id: country
+01:18:56.894 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Florida' into: By.id: state
+01:18:57.071 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'East Newton' into: By.id: city
+01:18:57.241 [main] INFO  com.afaqy.automation.core.BasePage - Typed '54516' into: By.id: zipcode
+01:18:57.419 [main] INFO  com.afaqy.automation.core.BasePage - Typed '3552978490' into: By.id: mobile_number
+01:18:57.419 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+01:18:59.030 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+01:19:02.740 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+01:19:02.740 [main] INFO  com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+01:19:05.134 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+01:19:05.135 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Logout
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+May 14, 2026 1:18:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+May 14, 2026 1:18:46 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.139. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="tc01_signupAndSignout[SignupUser(name=Dario Marvin, email=dario.marvin1778710720855@testmail.com, title=Mrs, password=Test@288258, day=28, month=October, year=1992, firstName=Dario, lastName=Marvin, company=Greenholt, Parker and Harvey, address1=55451 Ward Streets, address2=Suite 860, country=Canada, state=Arizona, city=East Lowellhaven, zipcode=62373, mobileNumber=2690900244, newsletter=true, specialOffers=true)](2)" classname="com.afaqy.automation.tests.signup.SignupTests" time="10.426">
+    <system-out><![CDATA[01:19:05.218 [main] INFO  com.afaqy.automation.listeners.TestListener - ? PASSED: tc01_signupAndSignout
+01:19:05.222 [main] INFO  com.afaqy.automation.core.BaseTest - PASSED: tc01_signupAndSignout
+01:19:05.645 [main] INFO  com.afaqy.automation.core.BaseTest - Browser closed after: tc01_signupAndSignout
+01:19:09.873 [main] INFO  com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+01:19:09.877 [main] INFO  com.afaqy.automation.listeners.TestListener - ? STARTING: tc01_signupAndSignout
+01:19:10.884 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+01:19:10.884 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+01:19:11.246 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Dario Marvin' into: By.cssSelector: input[data-qa='signup-name']
+01:19:11.247 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Dario Marvin
+01:19:11.466 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'dario.marvin1778710720855@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+01:19:11.467 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup email: dario.marvin1778710720855@testmail.com
+01:19:12.431 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+01:19:12.432 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+01:19:12.633 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender2
+01:19:12.633 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Selected title: Mrs
+01:19:12.807 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Test@288258' into: By.id: password
+01:19:13.164 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'October' from: By.id: months
+01:19:13.399 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+01:19:13.479 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+01:19:13.643 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Dario' into: By.id: first_name
+01:19:13.815 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Marvin' into: By.id: last_name
+01:19:14.003 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Greenholt, Parker and Harvey' into: By.id: company
+01:19:14.197 [main] INFO  com.afaqy.automation.core.BasePage - Typed '55451 Ward Streets' into: By.id: address1
+01:19:14.386 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Suite 860' into: By.id: address2
+01:19:14.540 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'Canada' from: By.id: country
+01:19:14.722 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Arizona' into: By.id: state
+01:19:14.928 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'East Lowellhaven' into: By.id: city
+01:19:15.096 [main] INFO  com.afaqy.automation.core.BasePage - Typed '62373' into: By.id: zipcode
+01:19:15.280 [main] INFO  com.afaqy.automation.core.BasePage - Typed '2690900244' into: By.id: mobile_number
+01:19:15.280 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+01:19:16.899 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+01:19:18.840 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+01:19:18.840 [main] INFO  com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+01:19:20.249 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+01:19:20.250 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Logout
+]]></system-out>
+    <system-err><![CDATA[May 14, 2026 1:19:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+May 14, 2026 1:19:07 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.139. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="tc01_signupAndSignout[SignupUser(name=Magen Quigley, email=magen.quigley1778710720859@testmail.com, title=Mrs, password=Test@821279, day=27, month=August, year=1989, firstName=Magen, lastName=Quigley, company=Bartoletti, Cole and Weissnat, address1=566 Annamarie Plains, address2=Apt. 517, country=United States, state=Texas, city=Kerlukestad, zipcode=07293, mobileNumber=5025879079, newsletter=true, specialOffers=true)](3)" classname="com.afaqy.automation.tests.signup.SignupTests" time="9.978">
+    <system-out><![CDATA[01:19:20.304 [main] INFO  com.afaqy.automation.listeners.TestListener - ? PASSED: tc01_signupAndSignout
+01:19:20.306 [main] INFO  com.afaqy.automation.core.BaseTest - PASSED: tc01_signupAndSignout
+01:19:20.601 [main] INFO  com.afaqy.automation.core.BaseTest - Browser closed after: tc01_signupAndSignout
+01:19:25.883 [main] INFO  com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+01:19:25.888 [main] INFO  com.afaqy.automation.listeners.TestListener - ? STARTING: tc01_signupAndSignout
+01:19:26.871 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+01:19:26.871 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+01:19:27.229 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Magen Quigley' into: By.cssSelector: input[data-qa='signup-name']
+01:19:27.230 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Magen Quigley
+01:19:27.445 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'magen.quigley1778710720859@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+01:19:27.446 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup email: magen.quigley1778710720859@testmail.com
+01:19:28.426 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+01:19:28.427 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+01:19:28.623 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender2
+01:19:28.623 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Selected title: Mrs
+01:19:28.802 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Test@821279' into: By.id: password
+01:19:29.132 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'August' from: By.id: months
+01:19:29.359 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+01:19:29.430 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+01:19:29.594 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Magen' into: By.id: first_name
+01:19:29.772 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Quigley' into: By.id: last_name
+01:19:29.980 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Bartoletti, Cole and Weissnat' into: By.id: company
+01:19:30.165 [main] INFO  com.afaqy.automation.core.BasePage - Typed '566 Annamarie Plains' into: By.id: address1
+01:19:30.353 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Apt. 517' into: By.id: address2
+01:19:30.501 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'United States' from: By.id: country
+01:19:30.664 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Texas' into: By.id: state
+01:19:30.850 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Kerlukestad' into: By.id: city
+01:19:31.016 [main] INFO  com.afaqy.automation.core.BasePage - Typed '07293' into: By.id: zipcode
+01:19:31.193 [main] INFO  com.afaqy.automation.core.BasePage - Typed '5025879079' into: By.id: mobile_number
+01:19:31.194 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+01:19:32.787 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+01:19:34.593 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+01:19:34.593 [main] INFO  com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+01:19:35.816 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+01:19:35.817 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Logout
+]]></system-out>
+    <system-err><![CDATA[May 14, 2026 1:19:22 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+May 14, 2026 1:19:22 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.139. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="tc02_duplicateEmailShowsError" classname="com.afaqy.automation.tests.signup.SignupTests" time="15.266">
+    <system-out><![CDATA[01:19:35.868 [main] INFO  com.afaqy.automation.listeners.TestListener - ? PASSED: tc01_signupAndSignout
+01:19:35.870 [main] INFO  com.afaqy.automation.core.BaseTest - PASSED: tc01_signupAndSignout
+01:19:36.176 [main] INFO  com.afaqy.automation.core.BaseTest - Browser closed after: tc01_signupAndSignout
+01:19:40.267 [main] INFO  com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+01:19:40.269 [main] INFO  com.afaqy.automation.listeners.TestListener - ? STARTING: tc02_duplicateEmailShowsError
+01:19:42.486 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+01:19:42.487 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+01:19:42.762 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Chun Cormier' into: By.cssSelector: input[data-qa='signup-name']
+01:19:42.762 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Chun Cormier
+01:19:42.966 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'chun.cormier1778710780275@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+01:19:42.967 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup email: chun.cormier1778710780275@testmail.com
+01:19:44.667 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+01:19:44.667 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+01:19:44.703 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender1
+01:19:44.703 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Selected title: Mr
+01:19:44.888 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Test@307621' into: By.id: password
+01:19:45.198 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'April' from: By.id: months
+01:19:45.411 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+01:19:45.481 [main] INFO  com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+01:19:45.632 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Chun' into: By.id: first_name
+01:19:45.799 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Cormier' into: By.id: last_name
+01:19:45.967 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Kuhlman-Bogisich' into: By.id: company
+01:19:46.160 [main] INFO  com.afaqy.automation.core.BasePage - Typed '1932 Ignacia Ranch' into: By.id: address1
+01:19:46.331 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Apt. 284' into: By.id: address2
+01:19:46.468 [main] INFO  com.afaqy.automation.core.BasePage - Selected 'Australia' from: By.id: country
+01:19:46.651 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Massachusetts' into: By.id: state
+01:19:46.824 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Greenton' into: By.id: city
+01:19:47.002 [main] INFO  com.afaqy.automation.core.BasePage - Typed '24244' into: By.id: zipcode
+01:19:47.210 [main] INFO  com.afaqy.automation.core.BasePage - Typed '8333038973' into: By.id: mobile_number
+01:19:47.210 [main] INFO  com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+01:19:49.120 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+01:19:50.900 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+01:19:50.900 [main] INFO  com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+01:19:52.297 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+01:19:52.297 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Logout
+01:19:53.281 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+01:19:53.281 [main] INFO  com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+01:19:53.549 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'Chun Cormier' into: By.cssSelector: input[data-qa='signup-name']
+01:19:53.549 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Chun Cormier
+01:19:53.768 [main] INFO  com.afaqy.automation.core.BasePage - Typed 'chun.cormier1778710780275@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+01:19:53.769 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Entered signup email: chun.cormier1778710780275@testmail.com
+01:19:55.380 [main] INFO  com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+01:19:55.380 [main] INFO  com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+]]></system-out>
+    <system-err><![CDATA[May 14, 2026 1:19:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 147
+May 14, 2026 1:19:37 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 147.0.7727.139. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

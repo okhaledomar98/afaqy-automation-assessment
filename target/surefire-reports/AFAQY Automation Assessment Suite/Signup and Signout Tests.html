@@ -1,0 +1,100 @@
+<html>
+<head>
+<title>TestNG:  Signup and Signout Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Signup and Signout Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>4/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu May 14 01:18:37 EEST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>78 seconds (78405 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.afaqy.automation.tests.signup.SignupTests.tc01_signupAndSignout()'><b>tc01_signupAndSignout</b><br>Test class: com.afaqy.automation.tests.signup.SignupTests<br>Test method: Register a new user and sign out successfully<br>Parameters: SignupUser(name=Magen Quigley, email=magen.quigley1778710720859@testmail.com, title=Mrs, password=Test@821279, day=27, month=August, year=1989, firstName=Magen, lastName=Quigley, company=Bartoletti, Cole and Weissnat, address1=566 Annamarie Plains, address2=Apt. 517, country=United States, state=Texas, city=Kerlukestad, zipcode=07293, mobileNumber=5025879079, newsletter=true, specialOffers=true)</td>
+<td></td>
+<td>9</td>
+<td>com.afaqy.automation.tests.signup.SignupTests@73041b7d</td></tr>
+<tr>
+<td title='com.afaqy.automation.tests.signup.SignupTests.tc02_duplicateEmailShowsError()'><b>tc02_duplicateEmailShowsError</b><br>Test class: com.afaqy.automation.tests.signup.SignupTests<br>Test method: Signup with an already registered email shows error</td>
+<td></td>
+<td>15</td>
+<td>com.afaqy.automation.tests.signup.SignupTests@73041b7d</td></tr>
+<tr>
+<td title='com.afaqy.automation.tests.signup.SignupTests.tc01_signupAndSignout()'><b>tc01_signupAndSignout</b><br>Test class: com.afaqy.automation.tests.signup.SignupTests<br>Test method: Register a new user and sign out successfully<br>Parameters: SignupUser(name=Janae Parker, email=janae.parker1778710720744@testmail.com, title=Mr, password=Test@463770, day=18, month=March, year=1996, firstName=Janae, lastName=Parker, company=Smith-Powlowski, address1=0662 Pfeffer Harbor, address2=Apt. 185, country=Canada, state=Florida, city=East Newton, zipcode=54516, mobileNumber=3552978490, newsletter=true, specialOffers=true)</td>
+<td></td>
+<td>14</td>
+<td>com.afaqy.automation.tests.signup.SignupTests@73041b7d</td></tr>
+<tr>
+<td title='com.afaqy.automation.tests.signup.SignupTests.tc01_signupAndSignout()'><b>tc01_signupAndSignout</b><br>Test class: com.afaqy.automation.tests.signup.SignupTests<br>Test method: Register a new user and sign out successfully<br>Parameters: SignupUser(name=Dario Marvin, email=dario.marvin1778710720855@testmail.com, title=Mrs, password=Test@288258, day=28, month=October, year=1992, firstName=Dario, lastName=Marvin, company=Greenholt, Parker and Harvey, address1=55451 Ward Streets, address2=Suite 860, country=Canada, state=Arizona, city=East Lowellhaven, zipcode=62373, mobileNumber=2690900244, newsletter=true, specialOffers=true)</td>
+<td></td>
+<td>10</td>
+<td>com.afaqy.automation.tests.signup.SignupTests@73041b7d</td></tr>
+</table><p>
+</body>
+</html>

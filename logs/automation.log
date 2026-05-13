@@ -1,0 +1,148 @@
+2026-05-14 01:18:50 INFO  [main] com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+2026-05-14 01:18:50 INFO  [main] com.afaqy.automation.listeners.TestListener - ? STARTING: tc01_signupAndSignout
+2026-05-14 01:18:52 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+2026-05-14 01:18:52 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+2026-05-14 01:18:52 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Janae Parker' into: By.cssSelector: input[data-qa='signup-name']
+2026-05-14 01:18:52 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Janae Parker
+2026-05-14 01:18:52 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'janae.parker1778710720744@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+2026-05-14 01:18:52 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup email: janae.parker1778710720744@testmail.com
+2026-05-14 01:18:54 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+2026-05-14 01:18:54 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+2026-05-14 01:18:54 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender1
+2026-05-14 01:18:54 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Selected title: Mr
+2026-05-14 01:18:54 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Test@463770' into: By.id: password
+2026-05-14 01:18:55 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'March' from: By.id: months
+2026-05-14 01:18:55 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+2026-05-14 01:18:55 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+2026-05-14 01:18:55 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Janae' into: By.id: first_name
+2026-05-14 01:18:55 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Parker' into: By.id: last_name
+2026-05-14 01:18:56 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Smith-Powlowski' into: By.id: company
+2026-05-14 01:18:56 INFO  [main] com.afaqy.automation.core.BasePage - Typed '0662 Pfeffer Harbor' into: By.id: address1
+2026-05-14 01:18:56 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Apt. 185' into: By.id: address2
+2026-05-14 01:18:56 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'Canada' from: By.id: country
+2026-05-14 01:18:56 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Florida' into: By.id: state
+2026-05-14 01:18:57 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'East Newton' into: By.id: city
+2026-05-14 01:18:57 INFO  [main] com.afaqy.automation.core.BasePage - Typed '54516' into: By.id: zipcode
+2026-05-14 01:18:57 INFO  [main] com.afaqy.automation.core.BasePage - Typed '3552978490' into: By.id: mobile_number
+2026-05-14 01:18:57 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+2026-05-14 01:18:59 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+2026-05-14 01:19:02 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+2026-05-14 01:19:02 INFO  [main] com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+2026-05-14 01:19:05 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+2026-05-14 01:19:05 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Logout
+2026-05-14 01:19:05 INFO  [main] com.afaqy.automation.listeners.TestListener - ? PASSED: tc01_signupAndSignout
+2026-05-14 01:19:05 INFO  [main] com.afaqy.automation.core.BaseTest - PASSED: tc01_signupAndSignout
+2026-05-14 01:19:05 INFO  [main] com.afaqy.automation.core.BaseTest - Browser closed after: tc01_signupAndSignout
+2026-05-14 01:19:09 INFO  [main] com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+2026-05-14 01:19:09 INFO  [main] com.afaqy.automation.listeners.TestListener - ? STARTING: tc01_signupAndSignout
+2026-05-14 01:19:10 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+2026-05-14 01:19:10 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+2026-05-14 01:19:11 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Dario Marvin' into: By.cssSelector: input[data-qa='signup-name']
+2026-05-14 01:19:11 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Dario Marvin
+2026-05-14 01:19:11 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'dario.marvin1778710720855@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+2026-05-14 01:19:11 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup email: dario.marvin1778710720855@testmail.com
+2026-05-14 01:19:12 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+2026-05-14 01:19:12 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+2026-05-14 01:19:12 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender2
+2026-05-14 01:19:12 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Selected title: Mrs
+2026-05-14 01:19:12 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Test@288258' into: By.id: password
+2026-05-14 01:19:13 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'October' from: By.id: months
+2026-05-14 01:19:13 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+2026-05-14 01:19:13 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+2026-05-14 01:19:13 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Dario' into: By.id: first_name
+2026-05-14 01:19:13 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Marvin' into: By.id: last_name
+2026-05-14 01:19:14 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Greenholt, Parker and Harvey' into: By.id: company
+2026-05-14 01:19:14 INFO  [main] com.afaqy.automation.core.BasePage - Typed '55451 Ward Streets' into: By.id: address1
+2026-05-14 01:19:14 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Suite 860' into: By.id: address2
+2026-05-14 01:19:14 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'Canada' from: By.id: country
+2026-05-14 01:19:14 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Arizona' into: By.id: state
+2026-05-14 01:19:14 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'East Lowellhaven' into: By.id: city
+2026-05-14 01:19:15 INFO  [main] com.afaqy.automation.core.BasePage - Typed '62373' into: By.id: zipcode
+2026-05-14 01:19:15 INFO  [main] com.afaqy.automation.core.BasePage - Typed '2690900244' into: By.id: mobile_number
+2026-05-14 01:19:15 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+2026-05-14 01:19:16 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+2026-05-14 01:19:18 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+2026-05-14 01:19:18 INFO  [main] com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+2026-05-14 01:19:20 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+2026-05-14 01:19:20 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Logout
+2026-05-14 01:19:20 INFO  [main] com.afaqy.automation.listeners.TestListener - ? PASSED: tc01_signupAndSignout
+2026-05-14 01:19:20 INFO  [main] com.afaqy.automation.core.BaseTest - PASSED: tc01_signupAndSignout
+2026-05-14 01:19:20 INFO  [main] com.afaqy.automation.core.BaseTest - Browser closed after: tc01_signupAndSignout
+2026-05-14 01:19:25 INFO  [main] com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+2026-05-14 01:19:25 INFO  [main] com.afaqy.automation.listeners.TestListener - ? STARTING: tc01_signupAndSignout
+2026-05-14 01:19:26 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+2026-05-14 01:19:26 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+2026-05-14 01:19:27 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Magen Quigley' into: By.cssSelector: input[data-qa='signup-name']
+2026-05-14 01:19:27 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Magen Quigley
+2026-05-14 01:19:27 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'magen.quigley1778710720859@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+2026-05-14 01:19:27 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup email: magen.quigley1778710720859@testmail.com
+2026-05-14 01:19:28 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+2026-05-14 01:19:28 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+2026-05-14 01:19:28 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender2
+2026-05-14 01:19:28 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Selected title: Mrs
+2026-05-14 01:19:28 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Test@821279' into: By.id: password
+2026-05-14 01:19:29 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'August' from: By.id: months
+2026-05-14 01:19:29 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+2026-05-14 01:19:29 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+2026-05-14 01:19:29 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Magen' into: By.id: first_name
+2026-05-14 01:19:29 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Quigley' into: By.id: last_name
+2026-05-14 01:19:29 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Bartoletti, Cole and Weissnat' into: By.id: company
+2026-05-14 01:19:30 INFO  [main] com.afaqy.automation.core.BasePage - Typed '566 Annamarie Plains' into: By.id: address1
+2026-05-14 01:19:30 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Apt. 517' into: By.id: address2
+2026-05-14 01:19:30 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'United States' from: By.id: country
+2026-05-14 01:19:30 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Texas' into: By.id: state
+2026-05-14 01:19:30 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Kerlukestad' into: By.id: city
+2026-05-14 01:19:31 INFO  [main] com.afaqy.automation.core.BasePage - Typed '07293' into: By.id: zipcode
+2026-05-14 01:19:31 INFO  [main] com.afaqy.automation.core.BasePage - Typed '5025879079' into: By.id: mobile_number
+2026-05-14 01:19:31 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+2026-05-14 01:19:32 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+2026-05-14 01:19:34 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+2026-05-14 01:19:34 INFO  [main] com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+2026-05-14 01:19:35 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+2026-05-14 01:19:35 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Logout
+2026-05-14 01:19:35 INFO  [main] com.afaqy.automation.listeners.TestListener - ? PASSED: tc01_signupAndSignout
+2026-05-14 01:19:35 INFO  [main] com.afaqy.automation.core.BaseTest - PASSED: tc01_signupAndSignout
+2026-05-14 01:19:36 INFO  [main] com.afaqy.automation.core.BaseTest - Browser closed after: tc01_signupAndSignout
+2026-05-14 01:19:40 INFO  [main] com.afaqy.automation.core.BaseTest - Browser launched: chrome | URL: https://automationexercise.com
+2026-05-14 01:19:40 INFO  [main] com.afaqy.automation.listeners.TestListener - ? STARTING: tc02_duplicateEmailShowsError
+2026-05-14 01:19:42 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+2026-05-14 01:19:42 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+2026-05-14 01:19:42 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Chun Cormier' into: By.cssSelector: input[data-qa='signup-name']
+2026-05-14 01:19:42 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Chun Cormier
+2026-05-14 01:19:42 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'chun.cormier1778710780275@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+2026-05-14 01:19:42 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup email: chun.cormier1778710780275@testmail.com
+2026-05-14 01:19:44 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+2026-05-14 01:19:44 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+2026-05-14 01:19:44 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: id_gender1
+2026-05-14 01:19:44 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Selected title: Mr
+2026-05-14 01:19:44 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Test@307621' into: By.id: password
+2026-05-14 01:19:45 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'April' from: By.id: months
+2026-05-14 01:19:45 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: newsletter
+2026-05-14 01:19:45 INFO  [main] com.afaqy.automation.core.BasePage - JS clicked: By.id: optin
+2026-05-14 01:19:45 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Chun' into: By.id: first_name
+2026-05-14 01:19:45 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Cormier' into: By.id: last_name
+2026-05-14 01:19:45 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Kuhlman-Bogisich' into: By.id: company
+2026-05-14 01:19:46 INFO  [main] com.afaqy.automation.core.BasePage - Typed '1932 Ignacia Ranch' into: By.id: address1
+2026-05-14 01:19:46 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Apt. 284' into: By.id: address2
+2026-05-14 01:19:46 INFO  [main] com.afaqy.automation.core.BasePage - Selected 'Australia' from: By.id: country
+2026-05-14 01:19:46 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Massachusetts' into: By.id: state
+2026-05-14 01:19:46 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Greenton' into: By.id: city
+2026-05-14 01:19:47 INFO  [main] com.afaqy.automation.core.BasePage - Typed '24244' into: By.id: zipcode
+2026-05-14 01:19:47 INFO  [main] com.afaqy.automation.core.BasePage - Typed '8333038973' into: By.id: mobile_number
+2026-05-14 01:19:47 INFO  [main] com.afaqy.automation.pages.AccountInfoPage - Form filled — submitting account creation
+2026-05-14 01:19:49 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='create-account']
+2026-05-14 01:19:50 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[data-qa='continue-button']
+2026-05-14 01:19:50 INFO  [main] com.afaqy.automation.pages.AccountCreatedPage - Clicked Continue on Account Created page
+2026-05-14 01:19:52 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/logout']
+2026-05-14 01:19:52 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Logout
+2026-05-14 01:19:53 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: a[href='/login']
+2026-05-14 01:19:53 INFO  [main] com.afaqy.automation.pages.HomePage - Clicked Signup/Login link
+2026-05-14 01:19:53 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'Chun Cormier' into: By.cssSelector: input[data-qa='signup-name']
+2026-05-14 01:19:53 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup name: Chun Cormier
+2026-05-14 01:19:53 INFO  [main] com.afaqy.automation.core.BasePage - Typed 'chun.cormier1778710780275@testmail.com' into: By.cssSelector: input[data-qa='signup-email']
+2026-05-14 01:19:53 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Entered signup email: chun.cormier1778710780275@testmail.com
+2026-05-14 01:19:55 INFO  [main] com.afaqy.automation.core.BasePage - Clicked: By.cssSelector: button[data-qa='signup-button']
+2026-05-14 01:19:55 INFO  [main] com.afaqy.automation.pages.SignupLoginPage - Clicked Signup button
+2026-05-14 01:19:55 INFO  [main] com.afaqy.automation.listeners.TestListener - ? PASSED: tc02_duplicateEmailShowsError
+2026-05-14 01:19:55 INFO  [main] com.afaqy.automation.core.BaseTest - PASSED: tc02_duplicateEmailShowsError
+2026-05-14 01:19:55 INFO  [main] com.afaqy.automation.core.BaseTest - Browser closed after: tc02_duplicateEmailShowsError

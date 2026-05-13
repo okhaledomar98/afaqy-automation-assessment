@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AFAQY Automation Assessment Suite" verbose="1" thread-count="1">
+
+    <parameter name="browser" value="chrome"/>
+
+    <test name="Signup and Signout Tests">
+        <classes>
+            <class name="com.afaqy.automation.tests.signup.SignupTests"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,14 @@
+com\afaqy\automation\core\BasePage.class
+com\afaqy\automation\core\BaseTest.class
+com\afaqy\automation\data\UserDataGenerator.class
+com\afaqy\automation\data\SignupUser.class
+com\afaqy\automation\pages\HomePage.class
+com\afaqy\automation\core\DriverFactory$1.class
+com\afaqy\automation\enums\BrowserType.class
+com\afaqy\automation\utils\ScreenshotUtils.class
+com\afaqy\automation\data\SignupUser$SignupUserBuilder.class
+com\afaqy\automation\config\ConfigReader.class
+com\afaqy\automation\pages\AccountInfoPage.class
+com\afaqy\automation\pages\SignupLoginPage.class
+com\afaqy\automation\core\DriverFactory.class
+com\afaqy\automation\pages\AccountCreatedPage.class

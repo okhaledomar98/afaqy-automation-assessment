@@ -1,0 +1,3 @@
+com\afaqy\automation\listeners\RetryAnalyzer.class
+com\afaqy\automation\listeners\TestListener.class
+com\afaqy\automation\tests\signup\SignupTests.class

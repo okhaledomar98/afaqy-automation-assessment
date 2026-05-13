@@ -1,0 +1,12 @@
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\config\ConfigReader.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\core\BasePage.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\core\BaseTest.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\core\DriverFactory.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\data\SignupUser.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\data\UserDataGenerator.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\enums\BrowserType.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\pages\AccountCreatedPage.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\pages\AccountInfoPage.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\pages\HomePage.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\pages\SignupLoginPage.java
+D:\Automation Tasks\Tasks\afaqy-automation-assessment\src\main\java\com\afaqy\automation\utils\ScreenshotUtils.java
